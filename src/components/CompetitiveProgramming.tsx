@@ -77,7 +77,7 @@ export default function CompetitiveProgramming() {
                 <div className="grid grid-cols-2 gap-3 my-5 p-3.5 rounded-2xl bg-slate-950/80 border border-slate-800/80">
                   <div>
                     <span className="text-[10px] font-mono uppercase tracking-wider text-slate-500">
-                      {item.rating ? 'Contest Rating' : 'Status'}
+                      {item.rating ? 'Peak Rating (Max)' : 'Status'}
                     </span>
                     <p className="text-xl sm:text-2xl font-extrabold font-mono text-amber-400 mt-0.5">
                       {item.rating || 'Active'}

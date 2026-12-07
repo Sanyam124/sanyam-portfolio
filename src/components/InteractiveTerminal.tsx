@@ -141,7 +141,7 @@ export default function InteractiveTerminal() {
           <div className="p-3 rounded-xl bg-emerald-950/40 border border-emerald-500/30 text-xs space-y-2 text-emerald-200">
             <p className="font-bold text-emerald-300 text-sm">🚀 Why hire Sanyam Sharma?</p>
             <p>• High academic discipline (8.87 CGPA, Parul University CSE-AI).</p>
-            <p>• Strong algorithmic problem-solving stamina (1700+ solved, LeetCode 1807).</p>
+            <p>• Strong algorithmic problem-solving stamina (1700+ solved, LeetCode 1849 peak).</p>
             <p>• Proven full-stack architectural craft (Next.js 15, atomic transactions, RBAC).</p>
             <p>• Enterprise platform certified (ServiceNow CSA, CAD) & AWS Cloud certified.</p>
             <div className="pt-1">

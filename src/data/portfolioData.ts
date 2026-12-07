@@ -68,21 +68,21 @@ export const PERSONAL_INFO = {
 export const COMPETITIVE_STATS: CompetitiveStats[] = [
   {
     platform: "LeetCode",
-    rating: "1807",
+    rating: "1849",
     solved: "500+",
-    tier: "Top 7% Worldwide",
+    tier: "Top 7% Worldwide • Peak Rating",
     profileUrl: "https://leetcode.com/u/sanyam_sharma_1",
     iconName: "Code2",
-    highlight: "Knight-level rating with 500+ solved across Data Structures & Dynamic Programming"
+    highlight: "Knight-level peak rating (1849) with 500+ solved across Data Structures & Dynamic Programming"
   },
   {
     platform: "CodeChef",
-    rating: "1470",
+    rating: "1505",
     solved: "1000+",
-    tier: "2-Star Competitive Coder",
+    tier: "2-Star Coder • Peak Rating",
     profileUrl: "https://codechef.com/users/sanyam124",
     iconName: "Flame",
-    highlight: "Over 1000 problems conquered in algorithmic contests and challenges"
+    highlight: "Peak rating 1505 with over 1000 problems conquered in algorithmic contests and challenges"
   },
   {
     platform: "Codeforces",

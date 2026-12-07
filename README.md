@@ -20,7 +20,7 @@ A high-performance, modern, and dark-mode-first developer portfolio engineered s
 
 2. **Metrics & Impact Ribbon:**
    - **8.87 CGPA** at Parul University (B.Tech CSE-AI).
-   - **1807 LeetCode Rating** (Knight tier, Top 7% worldwide).
+   - **1849 Peak LeetCode Rating** (Knight tier, Top 7% worldwide).
    - **1,700+ Problems Conquered** across LeetCode, CodeChef, and Codeforces.
    - **6x Verified Credentials** from ServiceNow, AWS, and IBM.
 
