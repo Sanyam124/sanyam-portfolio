@@ -197,7 +197,7 @@ export default function InteractiveTerminal() {
   };
 
   return (
-    <section id="terminal" className="py-20 relative bg-slate-950/40">
+    <section id="terminal" className="py-20 relative bg-slate-950/40 overflow-hidden">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
@@ -255,13 +255,13 @@ export default function InteractiveTerminal() {
             onSubmit={handleCommand}
             className="flex items-center gap-2 px-4 py-3 bg-slate-900/50 border-t border-slate-800/80"
           >
-            <span className="text-cyan-400 text-xs">sanyam@portfolio:~$</span>
+            <span className="text-cyan-400 text-xs shrink-0">sanyam@portfolio:~$</span>
             <input
               type="text"
               value={input}
               onChange={(e) => setInput(e.target.value)}
               placeholder="type 'help', 'skills', 'projects', 'dsa', 'hire'..."
-              className="flex-1 bg-transparent text-white text-xs focus:outline-none placeholder-slate-600 font-mono"
+              className="flex-1 min-w-0 bg-transparent text-white text-xs focus:outline-none placeholder-slate-600 font-mono"
             />
             <button
               type="submit"

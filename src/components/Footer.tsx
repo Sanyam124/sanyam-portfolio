@@ -29,7 +29,7 @@ export default function Footer() {
           </div>
 
           {/* Center Links */}
-          <div className="flex items-center gap-4 text-xs text-slate-400">
+          <div className="flex flex-wrap items-center justify-center gap-x-3 gap-y-2 text-xs text-slate-400">
             <a href="#about" className="hover:text-cyan-400 transition-colors">About</a>
             <span>•</span>
             <a href="#skills" className="hover:text-cyan-400 transition-colors">Skills</a>

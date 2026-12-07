@@ -96,7 +96,7 @@ export default function ContactSection() {
   };
 
   return (
-    <section id="contact" className="py-20 relative">
+    <section id="contact" className="py-20 relative overflow-hidden">
       
       {/* Background Accent */}
       <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[800px] h-[350px] bg-gradient-to-t from-cyan-600/10 via-blue-600/5 to-transparent rounded-full blur-[140px] pointer-events-none" />
@@ -123,16 +123,16 @@ export default function ContactSection() {
           <div className="lg:col-span-5 flex flex-col gap-4">
             
             {/* Email Card */}
-            <div className="p-5 rounded-2xl bg-slate-900/60 border border-slate-800 backdrop-blur-xl flex items-center justify-between group hover:border-cyan-500/30 transition-all">
-              <div className="flex items-center gap-3.5">
-                <div className="p-3 rounded-xl bg-cyan-500/10 text-cyan-400 border border-cyan-500/20">
+            <div className="p-4 sm:p-5 rounded-2xl bg-slate-900/60 border border-slate-800 backdrop-blur-xl flex items-center justify-between gap-3 group hover:border-cyan-500/30 transition-all">
+              <div className="flex items-center gap-3.5 min-w-0">
+                <div className="p-3 rounded-xl bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 shrink-0">
                   <Mail className="w-5 h-5" />
                 </div>
-                <div>
+                <div className="min-w-0">
                   <p className="text-xs text-slate-400 font-mono">Email Address</p>
                   <a
                     href={`mailto:${PERSONAL_INFO.email}`}
-                    className="text-sm font-semibold text-white hover:text-cyan-400 transition-colors"
+                    className="text-sm font-semibold text-white hover:text-cyan-400 transition-colors break-all"
                   >
                     {PERSONAL_INFO.email}
                   </a>
@@ -140,7 +140,7 @@ export default function ContactSection() {
               </div>
               <button
                 onClick={handleCopyEmail}
-                className="p-2 rounded-lg bg-slate-800 text-slate-400 hover:text-white transition-colors"
+                className="p-2 rounded-lg bg-slate-800 text-slate-400 hover:text-white transition-colors shrink-0"
                 title="Copy Email"
               >
                 {copiedEmail ? <Check className="w-4 h-4 text-emerald-400" /> : <Copy className="w-4 h-4" />}

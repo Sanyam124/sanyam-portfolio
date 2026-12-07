@@ -21,7 +21,7 @@ export default function ProjectsSection() {
   const [selectedProject, setSelectedProject] = useState<Project>(PROJECTS[0]);
 
   return (
-    <section id="projects" className="py-20 relative bg-slate-950/60">
+    <section id="projects" className="py-20 relative bg-slate-950/60 overflow-hidden">
       
       {/* Background Glow */}
       <div className="absolute top-1/3 left-1/2 -translate-x-1/2 w-[700px] h-[350px] bg-cyan-600/10 rounded-full blur-[150px] pointer-events-none" />

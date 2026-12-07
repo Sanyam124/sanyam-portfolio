@@ -137,7 +137,7 @@ export default function Hero() {
 
           {/* Right Image / Interactive Showcase Card (5 cols) */}
           <div className="lg:col-span-5 flex justify-center lg:justify-end">
-            <div className="relative group w-72 sm:w-80 md:w-96">
+            <div className="relative group w-full max-w-[300px] sm:max-w-[340px] md:max-w-[384px]">
               
               {/* Outer Glow Halo */}
               <div className="absolute -inset-1.5 bg-gradient-to-r from-cyan-500 via-blue-500 to-purple-600 rounded-3xl blur-xl opacity-40 group-hover:opacity-75 transition duration-500 group-hover:duration-200 animate-tilt" />
