@@ -27,10 +27,17 @@ export default function InteractiveTerminal() {
     },
   ]);
 
-  const bottomRef = useRef<HTMLDivElement>(null);
+  const terminalBodyRef = useRef<HTMLDivElement>(null);
+  const isInitialMount = useRef(true);
 
   useEffect(() => {
-    bottomRef.current?.scrollIntoView({ behavior: 'smooth' });
+    if (isInitialMount.current) {
+      isInitialMount.current = false;
+      return;
+    }
+    if (terminalBodyRef.current) {
+      terminalBodyRef.current.scrollTop = terminalBodyRef.current.scrollHeight;
+    }
   }, [history]);
 
   const handleCommand = (e: React.FormEvent) => {
@@ -228,7 +235,10 @@ export default function InteractiveTerminal() {
           </div>
 
           {/* Terminal Content Body */}
-          <div className="p-4 sm:p-6 max-h-96 overflow-y-auto space-y-4 text-xs">
+          <div
+            ref={terminalBodyRef}
+            className="p-4 sm:p-6 max-h-96 overflow-y-auto space-y-4 text-xs scroll-smooth"
+          >
             {history.map((item, idx) => (
               <div key={idx} className="space-y-1.5">
                 <div className="flex items-center gap-2 text-slate-400">
@@ -238,7 +248,6 @@ export default function InteractiveTerminal() {
                 <div className="pl-4">{item.output}</div>
               </div>
             ))}
-            <div ref={bottomRef} />
           </div>
 
           {/* Terminal Input Bar */}
