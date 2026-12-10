@@ -8,9 +8,14 @@ export interface Project {
   techStack: string[];
   liveUrl?: string;
   githubUrl?: string;
-  category: 'Full-Stack' | 'AI / Computer Vision' | 'System Design';
+  category: 'Full-Stack' | 'AI / Computer Vision' | 'Full-Stack AI' | 'System Design';
   featured: boolean;
   metrics: { label: string; value: string }[];
+  architectureNote: {
+    title: string;
+    description: string;
+    accent: 'cyan' | 'purple' | 'blue' | 'emerald';
+  };
 }
 
 export interface Certification {
@@ -100,6 +105,7 @@ export const SKILL_CATEGORIES = [
     skills: [
       { name: "Java", level: "Advanced", icon: "Coffee" },
       { name: "JavaScript (ES6+)", level: "Advanced", icon: "FileCode2" },
+      { name: "TypeScript", level: "Advanced", icon: "FileCode2" },
       { name: "Python", level: "Advanced", icon: "Terminal" },
       { name: "C++", level: "Proficient", icon: "Cpu" },
       { name: "SQL", level: "Advanced", icon: "Database" },
@@ -113,6 +119,9 @@ export const SKILL_CATEGORIES = [
       { name: "React 18/19", level: "Advanced", icon: "Atom" },
       { name: "Node.js", level: "Advanced", icon: "Server" },
       { name: "Express.js", level: "Advanced", icon: "Network" },
+      { name: "FastAPI", level: "Advanced", icon: "Zap" },
+      { name: "LangGraph", level: "Proficient", icon: "Network" },
+      { name: "Gemini API", level: "Advanced", icon: "Sparkles" },
       { name: "Flask", level: "Advanced", icon: "Zap" },
       { name: "Django", level: "Proficient", icon: "Layers" },
       { name: "OpenCV", level: "Proficient", icon: "Eye" },
@@ -159,6 +168,64 @@ export const SKILL_CATEGORIES = [
 
 export const PROJECTS: Project[] = [
   {
+    id: "careerpilot-ai",
+    title: "CareerPilot AI — Autonomous Career Intelligence Platform",
+    subtitle: "Multi-Agent LangGraph Workflow with Hybrid Semantic Job Matching & Voice Mock Interviews",
+    role: "Full-Stack AI Architect & Lead Developer",
+    category: "Full-Stack AI",
+    featured: true,
+    description: "Built a full-stack AI career intelligence & job preparation platform featuring deterministic PDF resume parsing, hybrid job matching, stateful multi-agent resume & cover letter optimization, voice-enabled mock interviews, learning roadmaps, and a Kanban application tracker.",
+    highlights: [
+      "Engineered a Hybrid Matching Engine combining exact normalized skill matching, Gemini semantic embeddings (gemini-embedding-001) with cosine similarity (≥ 0.82 threshold), and weighted scoring (2x required, 1x preferred).",
+      "Implemented a stateful LangGraph multi-agent workflow (Job Agent → Matching Agent → Optimizer Agent) with conditional routing, Human-in-the-Loop Accept/Reject controls, and LangSmith observability tracing.",
+      "Built a zero-cost Voice Mock Interviewer using browser Web Speech API (TTS + STT) paired with Gemini rubric grading (score/10, strengths, improvements).",
+      "Designed FastAPI REST APIs with strict Pydantic structured outputs, prompt-injection-resistant PDF parsing, bcrypt + JWT auth, and Neon PostgreSQL persistence."
+    ],
+    techStack: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Python", "FastAPI", "LangGraph", "Gemini API", "PostgreSQL (Neon)", "SQLAlchemy", "LangSmith"],
+    liveUrl: "https://new-career-pilot-ai.vercel.app",
+    githubUrl: "https://github.com/Sanyam124/CareerPilotAI",
+    metrics: [
+      { label: "AI Orchestration", value: "LangGraph + LangSmith" },
+      { label: "Job Matching", value: "Hybrid Cosine (0.82)" },
+      { label: "Backend & DB", value: "FastAPI + Neon Postgres" },
+      { label: "Safety", value: "Pydantic + HITL" }
+    ],
+    architectureNote: {
+      title: "Deterministic Hybrid Matcher & LangGraph HITL",
+      description: "Separates pypdf extraction from Gemini Pydantic structuring to block prompt injection. Hybrid scoring guarantees explainable percentages, while Human-in-the-Loop prevents AI fabrication.",
+      accent: "purple"
+    }
+  },
+  {
+    id: "devcollab",
+    title: "DevCollab — Real-Time Team Collaboration Platform",
+    subtitle: "Multi-Tenant MERN + Socket.IO Workspace with Drag-and-Drop Kanban & Aggregation Analytics",
+    role: "Full-Stack Architect & Backend Lead",
+    category: "Full-Stack",
+    featured: true,
+    description: "Built a multi-tenant team project management platform (Trello + Jira + Slack style) featuring RBAC workspaces, a real-time 4-column drag-and-drop Kanban board with optimistic UI rollback, @mention notifications, and MongoDB aggregation analytics.",
+    highlights: [
+      "Engineered dual-token JWT authentication (short-lived Access + Refresh Token Rotation) using HTTP-only SameSite cookies, SHA-256 hashed refresh tokens in MongoDB, and a concurrency-safe Axios 401 refresh lock.",
+      "Designed multi-tenant RBAC (Owner, Admin, Member) with custom Express middleware (requireWorkspaceRole, requireProjectAccess, requireTaskAccess) across 7 normalized MongoDB collections.",
+      "Implemented real-time Kanban synchronization and instant notifications via Socket.IO with cookie-authenticated WebSocket handshakes and isolated project:<id> / user:<id> rooms.",
+      "Built a Workspace Analytics Dashboard powered by MongoDB Aggregation Pipelines ($match, $group, $cond, $lookup, $unwind) with compound-indexed Kanban queries."
+    ],
+    techStack: ["MongoDB", "Express.js", "React 19", "Node.js", "Socket.IO", "Tailwind CSS", "JWT", "bcryptjs", "Axios"],
+    liveUrl: "https://devcollab-workspace.vercel.app",
+    githubUrl: "https://github.com/Sanyam124/DevCollab",
+    metrics: [
+      { label: "Auth Security", value: "Dual-Token + HttpOnly" },
+      { label: "Real-Time", value: "Socket.IO Rooms" },
+      { label: "Database", value: "7 Collections + Aggs" },
+      { label: "UX Resilience", value: "Optimistic Rollback" }
+    ],
+    architectureNote: {
+      title: "Concurrency-Safe Auth & Optimistic Kanban Sync",
+      description: "Shared Axios 401 refresh-promise lock prevents duplicate token rotation, while Socket.IO rooms and _id deduplication eliminate HTTP/WebSocket card race conditions.",
+      accent: "blue"
+    }
+  },
+  {
     id: "recircle",
     title: "ReCircle — Student Campus Marketplace",
     subtitle: "Full-Stack P2P Marketplace with Real-Time Negotiation & Fair-Trade Guardrails",
@@ -180,7 +247,12 @@ export const PROJECTS: Project[] = [
       { label: "Security", value: "JWT + OAuth + OTP" },
       { label: "Data Integrity", value: "Atomic Transactions" },
       { label: "Real-time", value: "Negotiation Engine" }
-    ]
+    ],
+    architectureNote: {
+      title: "P2P Atomic Escrow & OTP Protocol",
+      description: "Prevents inventory double-spending via multi-document MongoDB ACID sessions. Physical OTP confirmation triggers transactional item ownership transfer.",
+      accent: "cyan"
+    }
   },
   {
     id: "smart-attendance",
@@ -204,7 +276,12 @@ export const PROJECTS: Project[] = [
       { label: "Edge Hardware", value: "Smartphone Cameras" },
       { label: "Latency", value: "Sub-Second Live Match" },
       { label: "Multi-Tenancy", value: "Strict Org Isolation" }
-    ]
+    ],
+    architectureNote: {
+      title: "Sub-Second Edge Biometric Pipeline",
+      description: "dlib ResNet 128-D Euclidean vector matching with reverse SSH tunnels converting commodity mobile cameras into distributed zero-cost attendance nodes.",
+      accent: "emerald"
+    }
   }
 ];
 

@@ -154,27 +154,33 @@ export default function ProjectsSection() {
                     </div>
 
                     {/* Architecture details specific to project */}
-                    {project.id === 'recircle' ? (
-                      <div className="space-y-2.5 text-xs text-slate-300 bg-slate-900/40 p-3.5 rounded-xl border border-slate-800/50">
-                        <div className="flex items-center gap-2 text-cyan-300 font-semibold">
-                          <Lock className="w-3.5 h-3.5" />
-                          <span>P2P Atomic Escrow & OTP Protocol</span>
-                        </div>
-                        <p className="text-[11px] text-slate-400 leading-normal">
-                          Prevents inventory double-spending via multi-document MongoDB ACID sessions. Physical OTP confirmation triggers transactional item ownership transfer.
-                        </p>
+                    <div className="space-y-2.5 text-xs text-slate-300 bg-slate-900/40 p-3.5 rounded-xl border border-slate-800/50">
+                      <div
+                        className={`flex items-center gap-2 font-semibold ${
+                          project.architectureNote.accent === 'purple'
+                            ? 'text-purple-300'
+                            : project.architectureNote.accent === 'blue'
+                              ? 'text-blue-300'
+                              : project.architectureNote.accent === 'emerald'
+                                ? 'text-emerald-300'
+                                : 'text-cyan-300'
+                        }`}
+                      >
+                        {project.architectureNote.accent === 'purple' ? (
+                          <Cpu className="w-3.5 h-3.5 shrink-0" />
+                        ) : project.architectureNote.accent === 'blue' ? (
+                          <Layers className="w-3.5 h-3.5 shrink-0" />
+                        ) : project.architectureNote.accent === 'emerald' ? (
+                          <Zap className="w-3.5 h-3.5 shrink-0" />
+                        ) : (
+                          <Lock className="w-3.5 h-3.5 shrink-0" />
+                        )}
+                        <span>{project.architectureNote.title}</span>
                       </div>
-                    ) : (
-                      <div className="space-y-2.5 text-xs text-slate-300 bg-slate-900/40 p-3.5 rounded-xl border border-slate-800/50">
-                        <div className="flex items-center gap-2 text-purple-300 font-semibold">
-                          <Cpu className="w-3.5 h-3.5" />
-                          <span>Sub-Second Edge Biometric Pipeline</span>
-                        </div>
-                        <p className="text-[11px] text-slate-400 leading-normal">
-                          dlib ResNet 128-D Euclidean vector matching with reverse SSH tunnels converting commodity mobile cameras into distributed zero-cost attendance nodes.
-                        </p>
-                      </div>
-                    )}
+                      <p className="text-[11px] text-slate-400 leading-normal">
+                        {project.architectureNote.description}
+                      </p>
+                    </div>
                   </div>
 
                   {/* Quick Verification pill */}
