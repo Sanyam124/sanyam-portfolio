@@ -73,12 +73,12 @@ export const PERSONAL_INFO = {
 export const COMPETITIVE_STATS: CompetitiveStats[] = [
   {
     platform: "LeetCode",
-    rating: "1849",
-    solved: "500+",
-    tier: "Top 7% Worldwide • Peak Rating",
+    rating: "1926",
+    solved: "600+",
+    tier: "Knight Badge • Top 4.04%",
     profileUrl: "https://leetcode.com/u/sanyam_sharma_1",
     iconName: "Code2",
-    highlight: "Knight-level peak rating (1849) with 500+ solved across Data Structures & Dynamic Programming"
+    highlight: "Knight badge (1926 peak, Rank 77 in Biweekly 197 — 4/4 solved) with 600+ problems across DSA & DP"
   },
   {
     platform: "CodeChef",

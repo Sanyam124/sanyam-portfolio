@@ -52,7 +52,7 @@ export default function About() {
                 My passion lies in taking ambitious software concepts from blank whiteboard to resilient, user-facing production systems. Whether it is engineering atomic database transactions to eliminate race conditions in a campus marketplace (<span className="text-cyan-300 font-medium">ReCircle</span>), or orchestrating 128-dimensional biometric facial embeddings over real-time WebSockets with smartphone edge nodes, I love solving hard engineering puzzles.
               </p>
               <p className="text-slate-400 leading-relaxed text-xs sm:text-sm">
-                Beyond development, I have tested my algorithmic stamina by solving <strong className="text-white">1,700+ problems</strong> across LeetCode (1849 peak rating), CodeChef (1505 peak, 2-Star), and Codeforces. I bring certified enterprise and cloud competencies including <strong className="text-white">ServiceNow CSA, CAD</strong> and <strong className="text-white">AWS</strong>.
+                Beyond development, I have tested my algorithmic stamina by solving <strong className="text-white">1,800+ problems</strong> across LeetCode (1926 peak, Knight), CodeChef (1505 peak, 2-Star), and Codeforces. I bring certified enterprise and cloud competencies including <strong className="text-white">ServiceNow CSA, CAD</strong> and <strong className="text-white">AWS</strong>.
               </p>
             </div>
 
@@ -84,7 +84,7 @@ export default function About() {
                 </div>
                 <h4 className="font-semibold text-white text-sm">Algorithmic Rigor</h4>
                 <p className="mt-1 text-xs text-slate-400">
-                  1700+ solved problems, LeetCode 1849 peak Knight rating, complex dynamic programming, graph algorithms.
+                  1800+ solved problems, LeetCode 1926 Knight rating (Top 4.04%), complex dynamic programming, graph algorithms.
                 </p>
               </div>
 

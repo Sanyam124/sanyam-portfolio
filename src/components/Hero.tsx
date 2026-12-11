@@ -120,7 +120,7 @@ export default function Hero() {
             <div className="flex flex-wrap items-center gap-2 pt-4 border-t border-slate-800/80 w-full text-xs text-slate-400">
               <span className="font-mono text-slate-500 uppercase tracking-wider text-[11px] mr-1">Verified:</span>
               <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-900/80 border border-slate-800 text-slate-300">
-                <Code2 className="w-3.5 h-3.5 text-amber-400" /> LeetCode 1849 (Max)
+                <Code2 className="w-3.5 h-3.5 text-amber-400" /> LeetCode 1926 (Knight)
               </span>
               <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-slate-900/80 border border-slate-800 text-slate-300">
                 <ShieldCheck className="w-3.5 h-3.5 text-cyan-400" /> ServiceNow CSA & CAD
@@ -180,7 +180,7 @@ export default function Hero() {
                 {/* Quick stats under photo */}
                 <div className="mt-3.5 grid grid-cols-3 gap-2 text-center">
                   <div className="p-2 rounded-xl bg-slate-900/60 border border-slate-800/60">
-                    <p className="text-base font-bold font-mono text-white">1849</p>
+                    <p className="text-base font-bold font-mono text-white">1926</p>
                     <p className="text-[10px] text-slate-400">LeetCode Peak</p>
                   </div>
                   <div className="p-2 rounded-xl bg-slate-900/60 border border-slate-800/60">

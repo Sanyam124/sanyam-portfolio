@@ -14,9 +14,9 @@ const STATS = [
   },
   {
     icon: Trophy,
-    value: '1849',
+    value: '1926',
     label: 'LeetCode Peak Rating',
-    subtext: '500+ Solved • Knight Tier',
+    subtext: '600+ Solved • Knight (Top 4%)',
     color: 'text-amber-400',
     borderColor: 'border-amber-500/20',
     bgGlow: 'from-amber-500/10 to-transparent',
